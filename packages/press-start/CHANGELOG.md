@@ -1,3 +1,9 @@
+## @newhighsco/press-start [2.9.11](https://github.com/newhighsco/press-start/compare/@newhighsco/press-start@2.9.10...@newhighsco/press-start@2.9.11) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/chipset to v7.5.7 ([#3609](https://github.com/newhighsco/press-start/issues/3609)) ([6c31a65](https://github.com/newhighsco/press-start/commit/6c31a653a044c33d68adfb8a3caca03dd5e26a2b))
+
 ## @newhighsco/press-start [2.9.10](https://github.com/newhighsco/press-start/compare/@newhighsco/press-start@2.9.9...@newhighsco/press-start@2.9.10) (2026-11-01)
 
 ### Bug Fixes
