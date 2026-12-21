@@ -9,7 +9,6 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { DefaultSeo } from 'next-seo'
 import { func, object } from 'prop-types'
-import React from 'react'
 
 const preloadFonts = ({ urls }) =>
   urls
