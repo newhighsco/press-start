@@ -1,3 +1,9 @@
+## @newhighsco/press-start [2.10.1](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.10.0...%40newhighsco%2Fpress-start%402.10.1) (2026-12-21)
+
+### Bug Fixes
+
+* pin version of SVGR plugin ([f0d72a6](https://github.com/newhighsco/press-start/commit/f0d72a650365d1c77ab691e228fcc6f659449042))
+
 ## @newhighsco/press-start [2.10.0](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.9.12...%40newhighsco%2Fpress-start%402.10.0) (2026-12-21)
 
 ### Features
