@@ -3527,7 +3527,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/next-plugin-svgr@npm:*":
+"@newhighsco/next-plugin-svgr@npm:3.0.176":
   version: 3.0.176
   resolution: "@newhighsco/next-plugin-svgr@npm:3.0.176"
   dependencies:
@@ -3560,7 +3560,7 @@ __metadata:
   resolution: "@newhighsco/press-start@workspace:packages/press-start"
   dependencies:
     "@newhighsco/chipset": "npm:7.5.8"
-    "@newhighsco/next-plugin-svgr": "npm:*"
+    "@newhighsco/next-plugin-svgr": "npm:3.0.176"
     next-compose-plugins: "npm:2.2.1"
     next-seo: "npm:6.8.0"
   peerDependencies:

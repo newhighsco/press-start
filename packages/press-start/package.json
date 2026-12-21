@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@newhighsco/chipset": "7.5.8",
-    "@newhighsco/next-plugin-svgr": "*",
+    "@newhighsco/next-plugin-svgr": "3.0.176",
     "next-compose-plugins": "2.2.1",
     "next-seo": "6.8.0"
   },
