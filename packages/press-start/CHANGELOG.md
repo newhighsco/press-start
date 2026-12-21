@@ -1,3 +1,9 @@
+## @newhighsco/press-start [2.10.0](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.9.12...%40newhighsco%2Fpress-start%402.10.0) (2026-12-21)
+
+### Features
+
+* extend base config ([#3632](https://github.com/newhighsco/press-start/issues/3632)) ([0e3b416](https://github.com/newhighsco/press-start/commit/0e3b416aa4045a3eda599f707828cc72799962b3)), closes [#3394](https://github.com/newhighsco/press-start/issues/3394)
+
 ## @newhighsco/press-start [2.9.12](https://github.com/newhighsco/press-start/compare/@newhighsco/press-start@2.9.11...@newhighsco/press-start@2.9.12) (2026-12-16)
 
 ### Bug Fixes
