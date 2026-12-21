@@ -3527,7 +3527,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/next-plugin-svgr@npm:3.0.176":
+"@newhighsco/next-plugin-svgr@npm:*":
   version: 3.0.176
   resolution: "@newhighsco/next-plugin-svgr@npm:3.0.176"
   dependencies:
@@ -3560,6 +3560,8 @@ __metadata:
   resolution: "@newhighsco/press-start@workspace:packages/press-start"
   dependencies:
     "@newhighsco/chipset": "npm:7.5.8"
+    "@newhighsco/next-plugin-svgr": "npm:*"
+    next-compose-plugins: "npm:2.2.1"
     next-seo: "npm:6.8.0"
   peerDependencies:
     next: ^16
@@ -3638,7 +3640,6 @@ __metadata:
     "@newhighsco/editor-config": "npm:1.2.0"
     "@newhighsco/eslint-config": "npm:7.1.90"
     "@newhighsco/lint-staged-config": "npm:1.1.4"
-    "@newhighsco/next-plugin-svgr": "npm:3.0.176"
     "@newhighsco/postcss-config": "npm:4.0.104"
     "@newhighsco/press-start": "npm:*"
     "@newhighsco/prettier-config": "npm:2.3.21"
@@ -3653,7 +3654,6 @@ __metadata:
     husky: "npm:9.1.7"
     lint-staged: "npm:17.7.1"
     next: "npm:16.5.3"
-    next-compose-plugins: "npm:2.2.1"
     next-sitemap: "npm:4.2.3"
     postcss: "npm:8.5.35"
     prettier: "npm:3.10.3"

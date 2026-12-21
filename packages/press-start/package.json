@@ -16,8 +16,14 @@
   "files": [
     "src"
   ],
+  "exports": {
+    ".": "./src/index.js",
+    "./config": "./src/next.config.ts"
+  },
   "dependencies": {
     "@newhighsco/chipset": "7.5.8",
+    "@newhighsco/next-plugin-svgr": "*",
+    "next-compose-plugins": "2.2.1",
     "next-seo": "6.8.0"
   },
   "peerDependencies": {
