@@ -1,3 +1,9 @@
+## @newhighsco/press-start [2.11.0](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.10.1...%40newhighsco%2Fpress-start%402.11.0) (2026-12-21)
+
+### Features
+
+* **config:** export base config and plugins ([#3633](https://github.com/newhighsco/press-start/issues/3633)) ([0f37a0b](https://github.com/newhighsco/press-start/commit/0f37a0b22ca38f2f50ca67fed1bef3d9598aaa1b))
+
 ## @newhighsco/press-start [2.10.1](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.10.0...%40newhighsco%2Fpress-start%402.10.1) (2026-12-21)
 
 ### Bug Fixes
