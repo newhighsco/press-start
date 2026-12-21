@@ -21,7 +21,9 @@ export const base: NextConfig = {
 
 export const plugins = [[withSvgr, { inlineImageLimit: -1 }]]
 
+const baseConfig = withPlugins(plugins, base)
+
 const config = (nextConfig: NextConfig = {}, plugins = []) =>
-  extend(withPlugins(plugins, base)).withPlugins(plugins, nextConfig)
+  extend(baseConfig).withPlugins(plugins, nextConfig)
 
 export default config
