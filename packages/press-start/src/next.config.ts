@@ -2,6 +2,8 @@ import withSvgr from '@newhighsco/next-plugin-svgr'
 import type { NextConfig } from 'next'
 import { extend, withPlugins } from 'next-compose-plugins'
 
+const PLUGINS = [[withSvgr, { inlineImageLimit: -1 }]]
+
 export const base: NextConfig = {
   agentRules: false,
   experimental: { agentUpgrade: false },
@@ -19,11 +21,10 @@ export const base: NextConfig = {
   }
 }
 
-export const plugins = [[withSvgr, { inlineImageLimit: -1 }]]
-
-const composedConfig = withPlugins(plugins, base)
+export const compose = (nextConfig: NextConfig = {}) =>
+  withPlugins(PLUGINS, nextConfig)
 
 const config = (nextConfig: NextConfig = {}, plugins = []) =>
-  extend(composedConfig).withPlugins(plugins, nextConfig)
+  extend(compose(base)).withPlugins(plugins, nextConfig)
 
 export default config
