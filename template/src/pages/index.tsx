@@ -1,7 +1,6 @@
 import { Prose } from '@newhighsco/chipset'
 import type { NextPage } from 'next'
 import { LogoJsonLd, SocialProfileJsonLd } from 'next-seo'
-import React from 'react'
 
 import PageContainer from '~components/PageContainer'
 import config from '~config'
