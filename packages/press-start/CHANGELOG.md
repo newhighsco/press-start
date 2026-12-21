@@ -1,3 +1,9 @@
+## @newhighsco/press-start [2.11.1](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.11.0...%40newhighsco%2Fpress-start%402.11.1) (2026-12-21)
+
+### Bug Fixes
+
+* **config:** export compose function ([#3634](https://github.com/newhighsco/press-start/issues/3634)) ([257d4d6](https://github.com/newhighsco/press-start/commit/257d4d6b60b25d1f1a7cc3f2988ffadff22e2aea))
+
 ## @newhighsco/press-start [2.11.0](https://github.com/newhighsco/press-start/compare/%40newhighsco%2Fpress-start%402.10.1...%40newhighsco%2Fpress-start%402.11.0) (2026-12-21)
 
 ### Features
